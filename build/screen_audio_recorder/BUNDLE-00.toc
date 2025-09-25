@@ -1,0 +1,4 @@
+([('screen_audio_recorder',
+   '/Users/monjurulislamshoron/Downloads/Recoding '
+   'tools/dist/screen_audio_recorder',
+   'EXECUTABLE')],)
